@@ -27,28 +27,28 @@
 </table>
 <table>
   <tr>
+    <td align="center" width="16%"><a href="https://indieforgestudio.com/games/snowball-sled-rush/"><img src="https://www.shanebrumback.com/images/snowball-sled-rush-entry-screen-9x16.webp" width="100%" alt="Snowball Sled Rush, free mobile browser game" /></a><br /><a href="https://indieforgestudio.com/games/snowball-sled-rush/">Snowball Sled Rush</a></td>
     <td align="center" width="16%"><a href="https://indieforgestudio.com/games/rail-grind-rush/"><img src="https://www.shanebrumback.com/images/rail-grind-rush-entry-screen-9x16.webp" width="100%" alt="Rail Grind Rush, free mobile browser game" /></a><br /><a href="https://indieforgestudio.com/games/rail-grind-rush/">Rail Grind Rush</a></td>
     <td align="center" width="16%"><a href="https://indieforgestudio.com/games/lava-bridge-dash/"><img src="https://www.shanebrumback.com/images/lava-bridge-dash-entry-screen-9x16.webp" width="100%" alt="Lava Bridge Dash, free mobile browser game" /></a><br /><a href="https://indieforgestudio.com/games/lava-bridge-dash/">Lava Bridge Dash</a></td>
     <td align="center" width="16%"><a href="https://indieforgestudio.com/games/strike-flick/"><img src="https://www.shanebrumback.com/images/strike-flick-entry-screen-9x16.webp" width="100%" alt="Strike Flick, free mobile browser game" /></a><br /><a href="https://indieforgestudio.com/games/strike-flick/">Strike Flick</a></td>
     <td align="center" width="16%"><a href="https://indieforgestudio.com/games/sky-strike-lanes/"><img src="https://www.shanebrumback.com/images/sky-strike-lanes-entry-screen-9x16.webp" width="100%" alt="Sky Strike Lanes, free mobile browser game" /></a><br /><a href="https://indieforgestudio.com/games/sky-strike-lanes/">Sky Strike Lanes</a></td>
     <td align="center" width="16%"><a href="https://indieforgestudio.com/games/neon-turret-rush/"><img src="https://www.shanebrumback.com/images/neon-turret-rush-entry-screen-9x16.webp" width="100%" alt="Neon Turret Rush, free mobile browser game" /></a><br /><a href="https://indieforgestudio.com/games/neon-turret-rush/">Neon Turret Rush</a></td>
-    <td align="center" width="16%"><a href="https://indieforgestudio.com/games/drift-dash/"><img src="https://www.shanebrumback.com/images/drift-dash-entry-screen-9x16.webp" width="100%" alt="Drift Dash, free mobile browser game" /></a><br /><a href="https://indieforgestudio.com/games/drift-dash/">Drift Dash</a></td>
   </tr>
   <tr>
+    <td align="center" width="16%"><a href="https://indieforgestudio.com/games/drift-dash/"><img src="https://www.shanebrumback.com/images/drift-dash-entry-screen-9x16.webp" width="100%" alt="Drift Dash, free mobile browser game" /></a><br /><a href="https://indieforgestudio.com/games/drift-dash/">Drift Dash</a></td>
     <td align="center" width="16%"><a href="https://indieforgestudio.com/games/lane-gunner/"><img src="https://www.shanebrumback.com/images/lane-gunner-entry-screen-9x16.webp" width="100%" alt="Lane Gunner, free mobile browser game" /></a><br /><a href="https://indieforgestudio.com/games/lane-gunner/">Lane Gunner</a></td>
     <td align="center" width="16%"><a href="https://indieforgestudio.com/games/wall-flip/"><img src="https://www.shanebrumback.com/images/wall-flip-entry-screen-9x16.webp" width="100%" alt="Wall Flip, free mobile browser game" /></a><br /><a href="https://indieforgestudio.com/games/wall-flip/">Wall Flip</a></td>
     <td align="center" width="16%"><a href="https://indieforgestudio.com/games/rocket-lander/"><img src="https://www.shanebrumback.com/images/rocket-lander-entry-screen-9x16.webp" width="100%" alt="Rocket Lander, free mobile browser game" /></a><br /><a href="https://indieforgestudio.com/games/rocket-lander/">Rocket Lander</a></td>
     <td align="center" width="16%"><a href="https://indieforgestudio.com/games/balloon-guard/"><img src="https://www.shanebrumback.com/images/balloon-guard-entry-screen-9x16.webp" width="100%" alt="Balloon Guard, free mobile browser game" /></a><br /><a href="https://indieforgestudio.com/games/balloon-guard/">Balloon Guard</a></td>
     <td align="center" width="16%"><a href="https://indieforgestudio.com/games/tap-jump-road/"><img src="https://www.shanebrumback.com/images/tap-jump-road-entry-screen-9x16.webp" width="100%" alt="Tap Jump Road, free mobile browser game" /></a><br /><a href="https://indieforgestudio.com/games/tap-jump-road/">Tap Jump Road</a></td>
-    <td align="center" width="16%"><a href="https://indieforgestudio.com/games/helix-drop/"><img src="https://www.shanebrumback.com/images/helix-drop-entry-screen-9x16.webp" width="100%" alt="Helix Drop, free mobile browser game" /></a><br /><a href="https://indieforgestudio.com/games/helix-drop/">Helix Drop</a></td>
   </tr>
   <tr>
+    <td align="center" width="16%"><a href="https://indieforgestudio.com/games/helix-drop/"><img src="https://www.shanebrumback.com/images/helix-drop-entry-screen-9x16.webp" width="100%" alt="Helix Drop, free mobile browser game" /></a><br /><a href="https://indieforgestudio.com/games/helix-drop/">Helix Drop</a></td>
     <td align="center" width="16%"><a href="https://indieforgestudio.com/games/snake-glide/"><img src="https://www.shanebrumback.com/images/snake-glide-entry-screen-9x16.webp" width="100%" alt="Snake Glide 3D, free mobile browser game" /></a><br /><a href="https://indieforgestudio.com/games/snake-glide/">Snake Glide 3D</a></td>
     <td align="center" width="16%"><a href="https://indieforgestudio.com/games/fruit-slash/"><img src="https://www.shanebrumback.com/images/fruit-slash-entry-screen-9x16.webp" width="100%" alt="Fruit Slash, free mobile browser game" /></a><br /><a href="https://indieforgestudio.com/games/fruit-slash/">Fruit Slash</a></td>
     <td align="center" width="16%"><a href="https://indieforgestudio.com/games/sky-hopper/"><img src="https://www.shanebrumback.com/images/sky-hopper-entry-screen-9x16.webp" width="100%" alt="Sky Hopper, free mobile browser game" /></a><br /><a href="https://indieforgestudio.com/games/sky-hopper/">Sky Hopper</a></td>
     <td align="center" width="16%"><a href="https://indieforgestudio.com/games/knife-spin/"><img src="https://www.shanebrumback.com/images/knife-spin-entry-screen-9x16.webp" width="100%" alt="Knife Spin, free mobile browser game" /></a><br /><a href="https://indieforgestudio.com/games/knife-spin/">Knife Spin</a></td>
     <td align="center" width="16%"><a href="https://indieforgestudio.com/games/brick-blaster/"><img src="https://www.shanebrumback.com/images/brick-blaster-entry-screen-9x16.webp" width="100%" alt="Brick Blaster, free mobile browser game" /></a><br /><a href="https://indieforgestudio.com/games/brick-blaster/">Brick Blaster</a></td>
-    <td align="center" width="16%"><a href="https://indieforgestudio.com/games/stack-tower/"><img src="https://www.shanebrumback.com/images/stack-tower-entry-screen-9x16.webp" width="100%" alt="Stack Tower 3D, free mobile browser game" /></a><br /><a href="https://indieforgestudio.com/games/stack-tower/">Stack Tower 3D</a></td>
   </tr>
 </table>
 <!-- GAME-TEASER-COLLAGE:END -->
@@ -122,208 +122,212 @@ Free Three.js 3D browser games (5).
 | 5 | [AI Tic-Tac-Toe](https://www.shanebrumback.com/ai-tic-tac-toe.html) |
 
 ## Portrait Arcade Games on Indie Forge Studio
-Vertical, arcade-style games (32) on [Indie Forge Studio](https://indieforgestudio.com/).
+Vertical, arcade-style games (33) on [Indie Forge Studio](https://indieforgestudio.com/).
 
 | # | Game |
 |---|---|
-| 1 | [Rail Grind Rush](https://indieforgestudio.com/games/rail-grind-rush/) |
-| 2 | [Lava Bridge Dash](https://indieforgestudio.com/games/lava-bridge-dash/) |
-| 3 | [Strike Flick](https://indieforgestudio.com/games/strike-flick/) |
-| 4 | [Sky Strike Lanes](https://indieforgestudio.com/games/sky-strike-lanes/) |
-| 5 | [Skeletal System 3D Anatomy Quiz](https://indieforgestudio.com/games/anatomy-skeletal-system/) |
-| 6 | [Anatomy Muscular System](https://indieforgestudio.com/games/anatomy-muscular-system/) |
-| 7 | [Anatomy Joints Ligaments](https://indieforgestudio.com/games/anatomy-joints-ligaments/) |
-| 8 | [Anatomy Brain](https://indieforgestudio.com/games/anatomy-brain/) |
-| 9 | [Anatomy Nervous System](https://indieforgestudio.com/games/anatomy-nervous-system/) |
-| 10 | [Anatomy Digestive System](https://indieforgestudio.com/games/anatomy-digestive-system/) |
-| 11 | [Anatomy Respiratory System](https://indieforgestudio.com/games/anatomy-respiratory-system/) |
-| 12 | [IFS MedSim 3D Anatomy Games](https://indieforgestudio.com/games/anatomy/) |
-| 13 | [Anatomy Cardiovascular System](https://indieforgestudio.com/games/anatomy-cardiovascular-system/) |
-| 14 | [Anatomy Lymphatic System](https://indieforgestudio.com/games/anatomy-lymphatic-system/) |
-| 15 | [Neon Turret Rush](https://indieforgestudio.com/games/neon-turret-rush/) |
-| 16 | [Drift Dash](https://indieforgestudio.com/games/drift-dash/) |
-| 17 | [Lane Gunner](https://indieforgestudio.com/games/lane-gunner/) |
-| 18 | [Wall Flip](https://indieforgestudio.com/games/wall-flip/) |
-| 19 | [Rocket Lander](https://indieforgestudio.com/games/rocket-lander/) |
-| 20 | [Balloon Guard](https://indieforgestudio.com/games/balloon-guard/) |
-| 21 | [Tap Jump Road](https://indieforgestudio.com/games/tap-jump-road/) |
-| 22 | [Tic-Tac-Toe](https://indieforgestudio.com/games/tic-tac-toe/) |
-| 23 | [Lane Runner Drop](https://indieforgestudio.com/games/lane-runner-drop/) |
-| 24 | [Color Gate Rush](https://indieforgestudio.com/games/color-gate-rush/) |
-| 25 | [Stack Tower 3D](https://indieforgestudio.com/games/stack-tower/) |
-| 26 | [Orbit Dodge](https://indieforgestudio.com/games/orbit-dodge/) |
-| 27 | [Sky Hopper](https://indieforgestudio.com/games/sky-hopper/) |
-| 28 | [Knife Spin](https://indieforgestudio.com/games/knife-spin/) |
-| 29 | [Brick Blaster](https://indieforgestudio.com/games/brick-blaster/) |
-| 30 | [Helix Drop](https://indieforgestudio.com/games/helix-drop/) |
-| 31 | [Snake Glide 3D](https://indieforgestudio.com/games/snake-glide/) |
-| 32 | [Fruit Slash](https://indieforgestudio.com/games/fruit-slash/) |
+| 1 | [Snowball Sled Rush](https://indieforgestudio.com/games/snowball-sled-rush/) |
+| 2 | [Rail Grind Rush](https://indieforgestudio.com/games/rail-grind-rush/) |
+| 3 | [Lava Bridge Dash](https://indieforgestudio.com/games/lava-bridge-dash/) |
+| 4 | [Strike Flick](https://indieforgestudio.com/games/strike-flick/) |
+| 5 | [Sky Strike Lanes](https://indieforgestudio.com/games/sky-strike-lanes/) |
+| 6 | [Skeletal System 3D Anatomy Quiz](https://indieforgestudio.com/games/anatomy-skeletal-system/) |
+| 7 | [Anatomy Muscular System](https://indieforgestudio.com/games/anatomy-muscular-system/) |
+| 8 | [Anatomy Joints Ligaments](https://indieforgestudio.com/games/anatomy-joints-ligaments/) |
+| 9 | [Anatomy Brain](https://indieforgestudio.com/games/anatomy-brain/) |
+| 10 | [Anatomy Nervous System](https://indieforgestudio.com/games/anatomy-nervous-system/) |
+| 11 | [Anatomy Digestive System](https://indieforgestudio.com/games/anatomy-digestive-system/) |
+| 12 | [Anatomy Respiratory System](https://indieforgestudio.com/games/anatomy-respiratory-system/) |
+| 13 | [IFS MedSim 3D Anatomy Games](https://indieforgestudio.com/games/anatomy/) |
+| 14 | [Anatomy Cardiovascular System](https://indieforgestudio.com/games/anatomy-cardiovascular-system/) |
+| 15 | [Anatomy Lymphatic System](https://indieforgestudio.com/games/anatomy-lymphatic-system/) |
+| 16 | [Neon Turret Rush](https://indieforgestudio.com/games/neon-turret-rush/) |
+| 17 | [Drift Dash](https://indieforgestudio.com/games/drift-dash/) |
+| 18 | [Lane Gunner](https://indieforgestudio.com/games/lane-gunner/) |
+| 19 | [Wall Flip](https://indieforgestudio.com/games/wall-flip/) |
+| 20 | [Rocket Lander](https://indieforgestudio.com/games/rocket-lander/) |
+| 21 | [Balloon Guard](https://indieforgestudio.com/games/balloon-guard/) |
+| 22 | [Tap Jump Road](https://indieforgestudio.com/games/tap-jump-road/) |
+| 23 | [Tic-Tac-Toe](https://indieforgestudio.com/games/tic-tac-toe/) |
+| 24 | [Lane Runner Drop](https://indieforgestudio.com/games/lane-runner-drop/) |
+| 25 | [Color Gate Rush](https://indieforgestudio.com/games/color-gate-rush/) |
+| 26 | [Stack Tower 3D](https://indieforgestudio.com/games/stack-tower/) |
+| 27 | [Orbit Dodge](https://indieforgestudio.com/games/orbit-dodge/) |
+| 28 | [Sky Hopper](https://indieforgestudio.com/games/sky-hopper/) |
+| 29 | [Knife Spin](https://indieforgestudio.com/games/knife-spin/) |
+| 30 | [Brick Blaster](https://indieforgestudio.com/games/brick-blaster/) |
+| 31 | [Helix Drop](https://indieforgestudio.com/games/helix-drop/) |
+| 32 | [Snake Glide 3D](https://indieforgestudio.com/games/snake-glide/) |
+| 33 | [Fruit Slash](https://indieforgestudio.com/games/fruit-slash/) |
 
 ## Tutorials
-Free Three.js tutorials with live demos (85).
+Free Three.js tutorials with live demos (86).
 
 | # | Title |
 |---|---|
-| 1 | [How to Use the Pirate Ship Ocean Template: Tune, Remix & Publish](https://www.shanebrumback.com/tutorials/how-to-use-pirate-ship-ocean-template-live-3d-game-editor.html) |
-| 2 | [How to Build a 3D Wall Flip Game in Three.js (Portrait Starter Code)](https://www.shanebrumback.com/tutorials/how-to-build-wall-flip-portrait-game-threejs.html) |
-| 3 | [Three.js Projectile Trajectory Tutorial: Build an Artillery Aim Arc](https://www.shanebrumback.com/tutorials/threejs-projectile-trajectory-artillery-aim-arc-tutorial.html) |
-| 4 | [How to Build a 3D Rocket Lander Game in Three.js (Portrait Starter Code)](https://www.shanebrumback.com/tutorials/how-to-build-rocket-lander-portrait-game-threejs.html) |
-| 5 | [Three.js & Rapier Physics (Part 3): How to Add Rain and Weather Effects to a GTA-Style Car Game](https://www.shanebrumback.com/tutorials/threejs-rapier-how-to-add-rain-weather-effects-gta-style-car-game.html) |
-| 6 | [Three.js & Rapier Physics (Part 2): How to Add Night Lighting to a GTA-Style Car Game](https://www.shanebrumback.com/tutorials/threejs-rapier-how-to-add-night-lighting-gta-style-car-game.html) |
-| 7 | [Three.js & Rapier Physics (Part 1): How to Create a GTA-Style Car Game](https://www.shanebrumback.com/tutorials/threejs-rapier-physics-how-to-create-a-gta-style-car-game.html) |
-| 8 | [Three.js Multiplayer Game Tutorial: Smooth Players with Interpolation](https://www.shanebrumback.com/tutorials/threejs-multiplayer-game-interpolation-tutorial.html) |
-| 9 | [Three.js Cloth Simulation Part 1: Hang a Verlet Cloth Sheet](https://www.shanebrumback.com/tutorials/threejs-cloth-simulation-verlet-hanging-cloth-tutorial.html) |
-| 10 | [Three.js Cloth Simulation Part 2: Wave a Flag in the Wind](https://www.shanebrumback.com/tutorials/threejs-cloth-simulation-wind-flag-tutorial.html) |
-| 11 | [Three.js Cloth Simulation Tutorial: Build a Tearable Wind Flag](https://www.shanebrumback.com/tutorials/threejs-cloth-simulation-tearable-flag-tutorial.html) |
-| 12 | [Three.js Rapier Physics Tutorial: Rocket Lander with Thrust, Wind and Collision Events](https://www.shanebrumback.com/tutorials/threejs-rapier-physics-rocket-lander-tutorial.html) |
-| 13 | [Three.js Character Controller Tutorial: Stride-Synced Animation](https://www.shanebrumback.com/tutorials/threejs-character-controller-foot-sliding-stride-sync.html) |
-| 14 | [Three.js Xbox Controller Character Animation Tutorial](https://www.shanebrumback.com/tutorials/threejs-xbox-controller-character-animation.html) |
-| 15 | [How to Build an Educational Space Game in Three.js: Planet Quest](https://www.shanebrumback.com/tutorials/threejs-solar-system-educational-game-tutorial.html) |
-| 16 | [Post Processing 1 Million Polygons with ThreeJS and Audio Analyser](https://www.shanebrumback.com/post-processing-1-million-polygons-threejs.html) |
-| 17 | [Three.js GLSL Gradient Shader Cube Tutorial](https://www.shanebrumback.com/tutorials/threejs-3d-cube-glsl-gradient-shader.html) |
-| 18 | [Three.js Examples - Animated Fragment Shader Background](https://www.shanebrumback.com/threejs-examples-animated-fragment-shader-background.html) |
-| 19 | [Three.js Examples - Creating 3D Object and Fog](https://www.shanebrumback.com/threejs-examples-creating-3d-objects-with-fog.html) |
-| 20 | [Build a Neon Laser Ring Effect in Three.js](https://www.shanebrumback.com/threejs-examples-how-to-program-3d-laser-ring-effect.html) |
-| 21 | [Three.js Rocket Engine Particle System — Free Flame & Exhaust Plume Tutorial](https://www.shanebrumback.com/threejs-particle-system-rocket-engine.html) |
-| 22 | [Three.js Mobile On-Screen Joystick Character Controller Tutorial](https://www.shanebrumback.com/tutorials/3d-mobile-responsive-game-character-controller.html) |
-| 23 | [3D Rendering YouTube Videos: Three.js CSS3DRenderer Video Cube](https://www.shanebrumback.com/tutorials/3d-rendering-youtube-videos.html) |
-| 24 | [Three.js Transparent PNG Textures: Alpha, Cutouts and Glow VFX](https://www.shanebrumback.com/tutorials/adding-transparent-png-textures-to-3d-objects.html) |
-| 25 | [Multi-Color Cloud Particle System — Free Three.js Tutorial](https://www.shanebrumback.com/tutorials/animated-multi-color-cloud-particle-system.html) |
-| 26 | [Animated White Cloud Particle System in Three.js (Free Tutorial)](https://www.shanebrumback.com/tutorials/animated-white-cloud-particle-system.html) |
-| 27 | [Animating 3D Spheres & GLSL Fragment Shaders — Free Three.js Tutorial](https://www.shanebrumback.com/tutorials/animating-3d-spheres-and-fragment-shaders.html) |
-| 28 | [Building 3D Medical Simulations with Three.js: OR Walkthrough](https://www.shanebrumback.com/tutorials/building-3d-medical-simulations.html) |
-| 29 | [Three.js Camera Tracking a Stationary Object: lookAt Tutorial](https://www.shanebrumback.com/tutorials/camera-tracking-stationary-object.html) |
-| 30 | [How to Program a Comet Particle System in Three.js — Tutorial](https://www.shanebrumback.com/tutorials/comet-particle-system.html) |
-| 31 | [Animate and Click 3D Minecraft Models in Three.js (Free Tutorial)](https://www.shanebrumback.com/tutorials/animating-and-interacting-with-3d-minecraft-models-using-threejs.html) |
-| 32 | [Animate Simple 3D Objects in Three.js: Jumps, Spins and Flips](https://www.shanebrumback.com/tutorials/creating-and-animating-simple-3d-objects.html) |
-| 33 | [Endless Procedural Grass Field with Wind Shaders](https://www.shanebrumback.com/tutorials/endless-procedural-grass-field.html) |
-| 34 | [Three.js Star Field Particle Systems: Stars, Nebula and Warp](https://www.shanebrumback.com/tutorials/enhancing-your-website-with-threejs-star-field-particle-systems.html) |
-| 35 | [Three.js FPS Game Starter: Make a First Person Shooter (Free Code)](https://www.shanebrumback.com/tutorials/first-person-shooter-game-starter.html) |
-| 36 | [Three.js FPS Tutorial: Tommy Gun Shooter With Muzzle Flash](https://www.shanebrumback.com/tutorials/first-person-shooter-game-tommy-gun-starter-code.html) |
-| 37 | [Fun Interactive Particle System Programming with Three.js](https://www.shanebrumback.com/tutorials/fun-interactive-particle-system-programming-using-threejs.html) |
-| 38 | [How To Add Lighting To A Three.js Scene: 4 Light Types](https://www.shanebrumback.com/tutorials/how-to-add-lighting-to-a-threejs-scene.html) |
-| 39 | [How to Add Bloom Glow Effects in Three.js](https://www.shanebrumback.com/tutorials/how-to-add-threejs-bloom-glow.html) |
-| 40 | [How to Load a Torus Knot with Three.js](https://www.shanebrumback.com/tutorials/how-to-load-a-torus-knot-with-threejs.html) |
-| 41 | [Three.js Cube Series Part 3: Donut Scene with Shapes, Materials and Groups](https://www.shanebrumback.com/tutorials/how-to-load-threejs-scene-donut.html) |
-| 42 | [YouTube IFrame API JavaScript Tutorial: Embed, Control and List Videos](https://www.shanebrumback.com/tutorials/how-to-load-youtube-videos-on-a-web-page-with-youtube-api.html) |
-| 43 | [How to Make One Object Follow Another in Three.js](https://www.shanebrumback.com/tutorials/how-to-make-one-object-follow-another-threejs.html) |
-| 44 | [How to Program a 3D Menu in Three.js — Free Tutorial](https://www.shanebrumback.com/tutorials/how-to-program-a-3d-menu.html) |
-| 45 | [Three.js Fire Effect: Fire Fountain Particle System Tutorial](https://www.shanebrumback.com/tutorials/how-to-program-a-fire-fountain-particle-system.html) |
-| 46 | [Flashing Fragment Shader Effects in Three.js: Free Tutorial](https://www.shanebrumback.com/tutorials/how-to-program-flashing-fragment-shader-effects.html) |
-| 47 | [Select Multiple 3D Objects with a Three.js Raycaster](https://www.shanebrumback.com/tutorials/how-to-select-multiple-3d-objects-with-threejs-raycaster.html) |
-| 48 | [Interactive Audio Driven Particle Systems](https://www.shanebrumback.com/tutorials/interactive-audio-driven-particle-systems.html) |
-| 49 | [Interactive Audio Driven Sphere Particles](https://www.shanebrumback.com/tutorials/interactive-audio-sphere-particle-systems.html) |
-| 50 | [Interactive Smiley Particles: Catch a 3D Smiley in Three.js](https://www.shanebrumback.com/tutorials/interactive-smiley-particle-system.html) |
-| 51 | [Learning Three.js and Game Programming](https://www.shanebrumback.com/tutorials/learning-threejs-and-game-programming.html) |
-| 52 | [Loading and Animating Characters with Three.js](https://www.shanebrumback.com/tutorials/loading-and-animating-mandalorian-grogu-3d-model.html) |
-| 53 | [Three.js Explosion Effect: 3D Particle Blast Tutorial (Free Code)](https://www.shanebrumback.com/tutorials/particle-system-3d-blast-effect.html) |
-| 54 | [Three.js Examples - Programming 3D Games With Three.js](https://www.shanebrumback.com/tutorials/programming-3d-games-with-threejs.html) |
-| 55 | [Three.js Ball Knocks Down a Wall of Cubes: Collision Events](https://www.shanebrumback.com/tutorials/programming-3d-spheres-with-collision-events.html) |
-| 56 | [Programming Keyboard Inputs for Three.js First Person 3D Games](https://www.shanebrumback.com/tutorials/programming-keyboard-inputs-for-threejs-first-person-3d-games.html) |
-| 57 | [Rendering a 3D Cube with Three.js — Free Beginner Tutorial](https://www.shanebrumback.com/tutorials/rendering-a-3d-cube-with-threejs.html) |
-| 58 | [Make a Rigged 3D Capybara with Grok Bot and Three.js (No Code)](https://www.shanebrumback.com/tutorials/rigged-capybara-threejs.html) |
-| 59 | [Load & Control a Rigged 3D Character in Three.js (WASD) — Free GLB](https://www.shanebrumback.com/tutorials/rigged-super-soldier-threejs.html) |
-| 60 | [Selecting a 3D Cube with a Three.js Raycaster](https://www.shanebrumback.com/tutorials/selecting-3d-cube-with-threejs-raycasters.html) |
-| 61 | [How to Program a Simple Particle System — Free Three.js Tutorial](https://www.shanebrumback.com/tutorials/simple-particle-system.html) |
-| 62 | [Advantages of 3D Interactive Menus & Websites with Three.js](https://www.shanebrumback.com/tutorials/the-advantages-of-creating-3d-Interactive-menus-and-websites-using-threejs.html) |
-| 63 | [Build a Playable Three.js Game Character with Grok Bot](https://www.shanebrumback.com/tutorials/threejs-armored-soldier-grok-bot.html) |
-| 64 | [Build a Realistic Campfire with Grok Bot](https://www.shanebrumback.com/tutorials/threejs-campfire-grok-bot.html) |
-| 65 | [Blog Post - Three.js Examples - Exploring Interactive Visual Particle Systems](https://www.shanebrumback.com/tutorials/threejs-examples-exploring-interactive-visual-particle-systems.html) |
-| 66 | [Three.js Gerstner Waves and Buoyancy: Water Shader Tutorial](https://www.shanebrumback.com/tutorials/threejs-gerstner-waves-buoyancy.html) |
-| 67 | [Many Fires, Two Draw Calls — GPU Flames, Embers & Smoke in Three.js](https://www.shanebrumback.com/tutorials/threejs-gpu-fire-particles-two-draw-calls.html) |
-| 68 | [Endless Procedural Terrain in Three.js: Infinite Chunks + WASD](https://www.shanebrumback.com/tutorials/threejs-infinite-terrain-chunks-wasd-character.html) |
-| 69 | [Three.js Noise Terrain: fBm, Ridged Mountains + Domain Warping](https://www.shanebrumback.com/tutorials/threejs-noise-terrain-fbm-ridged-domain-warp.html) |
-| 70 | [3D Rockfire Explosion — Free Three.js Tutorial](https://www.shanebrumback.com/tutorials/threejs-rockfire-explosion.html) |
-| 71 | [Ground Mist and Smoke in One Draw Call with Three.js](https://www.shanebrumback.com/tutorials/threejs-smoke-ground-mist-super-soldier-battle.html) |
-| 72 | [Your First Three.js Scene: Spinning Cube — Beginner Tutorial](https://www.shanebrumback.com/tutorials/threejs-spinning-cube-starter.html) |
-| 73 | [Scatter Pickups on Three.js Terrain: Raycast Placement & Spacing](https://www.shanebrumback.com/tutorials/threejs-spread-pickups-terrain-raycast-spacing.html) |
-| 74 | [Three.js Terrain LOD: Skirts, Splat Shader and Worker Chunks](https://www.shanebrumback.com/tutorials/threejs-terrain-lod-splat-shader-grass.html) |
-| 75 | [Walls That Stop Bullets in Three.js — Box Colliders & BVH Raycasts](https://www.shanebrumback.com/tutorials/threejs-wall-colliders-bvh-bullet-blocking.html) |
-| 76 | [Threejs Examples - Tracking Animated 3D Objects With The Camera.](https://www.shanebrumback.com/tutorials/tracking-animated-3d-objects-with-the-camera.html) |
-| 77 | [Using Three.js Pointer Lock Controls for Online 3D Games](https://www.shanebrumback.com/tutorials/using-threejs-pointer-lock-controls-for-online-3d-games.html) |
-| 78 | [Three.js Water Shader Tutorial: Realistic Ocean (Live Demo + Code)](https://www.shanebrumback.com/tutorials/water-shader-effects.html) |
-| 79 | [Three.js FPS Controls: PointerLockControls, Pitch Clamp, Momentum](https://www.shanebrumback.com/tutorials/threejs-fps-controls-pointerlockcontrols-tutorial.html) |
-| 80 | [Three.js CAS Sharpen Pass: Contrast Adaptive Sharpening](https://www.shanebrumback.com/tutorials/threejs-cas-sharpen-pass-tutorial.html) |
-| 81 | [YouTube Video in Three.js: CSS3D Screen, VideoTexture and Glow VFX](https://www.shanebrumback.com/tutorials/threejs-youtube-video-texture.html) |
-| 82 | [Three.js Solar System for Beginners: Orbits and Hover-to-Learn](https://www.shanebrumback.com/tutorials/threejs-solar-system-beginner-tutorial.html) |
-| 83 | [Animating 3D GLTF Models in Three.js: AnimationMixer Tutorial](https://www.shanebrumback.com/tutorials/animating-3d-gltf-models.html) |
-| 84 | [Three.js Examples - Selecting 3D Minecraft Models Using Raycasters](https://www.shanebrumback.com/tutorials/selecting-3d-minecraft-models-using-raycasters.html) |
-| 85 | [Using Three.js to Develop Online 3D Browser Games](https://www.shanebrumback.com/tutorials/using-threejs-to-develop-online-3D=browser-games.html) |
+| 1 | [How to Use the Ocean Voyage Template: Tune, Remix & Publish](https://www.shanebrumback.com/tutorials/how-to-use-ocean-voyage-template-live-3d-game-editor.html) |
+| 2 | [How to Use the Pirate Ship Ocean Template: Tune, Remix & Publish](https://www.shanebrumback.com/tutorials/how-to-use-pirate-ship-ocean-template-live-3d-game-editor.html) |
+| 3 | [How to Build a 3D Wall Flip Game in Three.js (Portrait Starter Code)](https://www.shanebrumback.com/tutorials/how-to-build-wall-flip-portrait-game-threejs.html) |
+| 4 | [Three.js Projectile Trajectory Tutorial: Build an Artillery Aim Arc](https://www.shanebrumback.com/tutorials/threejs-projectile-trajectory-artillery-aim-arc-tutorial.html) |
+| 5 | [How to Build a 3D Rocket Lander Game in Three.js (Portrait Starter Code)](https://www.shanebrumback.com/tutorials/how-to-build-rocket-lander-portrait-game-threejs.html) |
+| 6 | [Three.js & Rapier Physics (Part 3): How to Add Rain and Weather Effects to a GTA-Style Car Game](https://www.shanebrumback.com/tutorials/threejs-rapier-how-to-add-rain-weather-effects-gta-style-car-game.html) |
+| 7 | [Three.js & Rapier Physics (Part 2): How to Add Night Lighting to a GTA-Style Car Game](https://www.shanebrumback.com/tutorials/threejs-rapier-how-to-add-night-lighting-gta-style-car-game.html) |
+| 8 | [Three.js & Rapier Physics (Part 1): How to Create a GTA-Style Car Game](https://www.shanebrumback.com/tutorials/threejs-rapier-physics-how-to-create-a-gta-style-car-game.html) |
+| 9 | [Three.js Multiplayer Game Tutorial: Smooth Players with Interpolation](https://www.shanebrumback.com/tutorials/threejs-multiplayer-game-interpolation-tutorial.html) |
+| 10 | [Three.js Cloth Simulation Part 1: Hang a Verlet Cloth Sheet](https://www.shanebrumback.com/tutorials/threejs-cloth-simulation-verlet-hanging-cloth-tutorial.html) |
+| 11 | [Three.js Cloth Simulation Part 2: Wave a Flag in the Wind](https://www.shanebrumback.com/tutorials/threejs-cloth-simulation-wind-flag-tutorial.html) |
+| 12 | [Three.js Cloth Simulation Tutorial: Build a Tearable Wind Flag](https://www.shanebrumback.com/tutorials/threejs-cloth-simulation-tearable-flag-tutorial.html) |
+| 13 | [Three.js Rapier Physics Tutorial: Rocket Lander with Thrust, Wind and Collision Events](https://www.shanebrumback.com/tutorials/threejs-rapier-physics-rocket-lander-tutorial.html) |
+| 14 | [Three.js Character Controller Tutorial: Stride-Synced Animation](https://www.shanebrumback.com/tutorials/threejs-character-controller-foot-sliding-stride-sync.html) |
+| 15 | [Three.js Xbox Controller Character Animation Tutorial](https://www.shanebrumback.com/tutorials/threejs-xbox-controller-character-animation.html) |
+| 16 | [How to Build an Educational Space Game in Three.js: Planet Quest](https://www.shanebrumback.com/tutorials/threejs-solar-system-educational-game-tutorial.html) |
+| 17 | [Post Processing 1 Million Polygons with ThreeJS and Audio Analyser](https://www.shanebrumback.com/post-processing-1-million-polygons-threejs.html) |
+| 18 | [Three.js GLSL Gradient Shader Cube Tutorial](https://www.shanebrumback.com/tutorials/threejs-3d-cube-glsl-gradient-shader.html) |
+| 19 | [Three.js Examples - Animated Fragment Shader Background](https://www.shanebrumback.com/threejs-examples-animated-fragment-shader-background.html) |
+| 20 | [Three.js Examples - Creating 3D Object and Fog](https://www.shanebrumback.com/threejs-examples-creating-3d-objects-with-fog.html) |
+| 21 | [Build a Neon Laser Ring Effect in Three.js](https://www.shanebrumback.com/threejs-examples-how-to-program-3d-laser-ring-effect.html) |
+| 22 | [Three.js Rocket Engine Particle System — Free Flame & Exhaust Plume Tutorial](https://www.shanebrumback.com/threejs-particle-system-rocket-engine.html) |
+| 23 | [Three.js Mobile On-Screen Joystick Character Controller Tutorial](https://www.shanebrumback.com/tutorials/3d-mobile-responsive-game-character-controller.html) |
+| 24 | [3D Rendering YouTube Videos: Three.js CSS3DRenderer Video Cube](https://www.shanebrumback.com/tutorials/3d-rendering-youtube-videos.html) |
+| 25 | [Three.js Transparent PNG Textures: Alpha, Cutouts and Glow VFX](https://www.shanebrumback.com/tutorials/adding-transparent-png-textures-to-3d-objects.html) |
+| 26 | [Multi-Color Cloud Particle System — Free Three.js Tutorial](https://www.shanebrumback.com/tutorials/animated-multi-color-cloud-particle-system.html) |
+| 27 | [Animated White Cloud Particle System in Three.js (Free Tutorial)](https://www.shanebrumback.com/tutorials/animated-white-cloud-particle-system.html) |
+| 28 | [Animating 3D Spheres & GLSL Fragment Shaders — Free Three.js Tutorial](https://www.shanebrumback.com/tutorials/animating-3d-spheres-and-fragment-shaders.html) |
+| 29 | [Building 3D Medical Simulations with Three.js: OR Walkthrough](https://www.shanebrumback.com/tutorials/building-3d-medical-simulations.html) |
+| 30 | [Three.js Camera Tracking a Stationary Object: lookAt Tutorial](https://www.shanebrumback.com/tutorials/camera-tracking-stationary-object.html) |
+| 31 | [How to Program a Comet Particle System in Three.js — Tutorial](https://www.shanebrumback.com/tutorials/comet-particle-system.html) |
+| 32 | [Animate and Click 3D Minecraft Models in Three.js (Free Tutorial)](https://www.shanebrumback.com/tutorials/animating-and-interacting-with-3d-minecraft-models-using-threejs.html) |
+| 33 | [Animate Simple 3D Objects in Three.js: Jumps, Spins and Flips](https://www.shanebrumback.com/tutorials/creating-and-animating-simple-3d-objects.html) |
+| 34 | [Endless Procedural Grass Field with Wind Shaders](https://www.shanebrumback.com/tutorials/endless-procedural-grass-field.html) |
+| 35 | [Three.js Star Field Particle Systems: Stars, Nebula and Warp](https://www.shanebrumback.com/tutorials/enhancing-your-website-with-threejs-star-field-particle-systems.html) |
+| 36 | [Three.js FPS Game Starter: Make a First Person Shooter (Free Code)](https://www.shanebrumback.com/tutorials/first-person-shooter-game-starter.html) |
+| 37 | [Three.js FPS Tutorial: Tommy Gun Shooter With Muzzle Flash](https://www.shanebrumback.com/tutorials/first-person-shooter-game-tommy-gun-starter-code.html) |
+| 38 | [Fun Interactive Particle System Programming with Three.js](https://www.shanebrumback.com/tutorials/fun-interactive-particle-system-programming-using-threejs.html) |
+| 39 | [How To Add Lighting To A Three.js Scene: 4 Light Types](https://www.shanebrumback.com/tutorials/how-to-add-lighting-to-a-threejs-scene.html) |
+| 40 | [How to Add Bloom Glow Effects in Three.js](https://www.shanebrumback.com/tutorials/how-to-add-threejs-bloom-glow.html) |
+| 41 | [How to Load a Torus Knot with Three.js](https://www.shanebrumback.com/tutorials/how-to-load-a-torus-knot-with-threejs.html) |
+| 42 | [Three.js Cube Series Part 3: Donut Scene with Shapes, Materials and Groups](https://www.shanebrumback.com/tutorials/how-to-load-threejs-scene-donut.html) |
+| 43 | [YouTube IFrame API JavaScript Tutorial: Embed, Control and List Videos](https://www.shanebrumback.com/tutorials/how-to-load-youtube-videos-on-a-web-page-with-youtube-api.html) |
+| 44 | [How to Make One Object Follow Another in Three.js](https://www.shanebrumback.com/tutorials/how-to-make-one-object-follow-another-threejs.html) |
+| 45 | [How to Program a 3D Menu in Three.js — Free Tutorial](https://www.shanebrumback.com/tutorials/how-to-program-a-3d-menu.html) |
+| 46 | [Three.js Fire Effect: Fire Fountain Particle System Tutorial](https://www.shanebrumback.com/tutorials/how-to-program-a-fire-fountain-particle-system.html) |
+| 47 | [Flashing Fragment Shader Effects in Three.js: Free Tutorial](https://www.shanebrumback.com/tutorials/how-to-program-flashing-fragment-shader-effects.html) |
+| 48 | [Select Multiple 3D Objects with a Three.js Raycaster](https://www.shanebrumback.com/tutorials/how-to-select-multiple-3d-objects-with-threejs-raycaster.html) |
+| 49 | [Interactive Audio Driven Particle Systems](https://www.shanebrumback.com/tutorials/interactive-audio-driven-particle-systems.html) |
+| 50 | [Interactive Audio Driven Sphere Particles](https://www.shanebrumback.com/tutorials/interactive-audio-sphere-particle-systems.html) |
+| 51 | [Interactive Smiley Particles: Catch a 3D Smiley in Three.js](https://www.shanebrumback.com/tutorials/interactive-smiley-particle-system.html) |
+| 52 | [Learning Three.js and Game Programming](https://www.shanebrumback.com/tutorials/learning-threejs-and-game-programming.html) |
+| 53 | [Loading and Animating Characters with Three.js](https://www.shanebrumback.com/tutorials/loading-and-animating-mandalorian-grogu-3d-model.html) |
+| 54 | [Three.js Explosion Effect: 3D Particle Blast Tutorial (Free Code)](https://www.shanebrumback.com/tutorials/particle-system-3d-blast-effect.html) |
+| 55 | [Three.js Examples - Programming 3D Games With Three.js](https://www.shanebrumback.com/tutorials/programming-3d-games-with-threejs.html) |
+| 56 | [Three.js Ball Knocks Down a Wall of Cubes: Collision Events](https://www.shanebrumback.com/tutorials/programming-3d-spheres-with-collision-events.html) |
+| 57 | [Programming Keyboard Inputs for Three.js First Person 3D Games](https://www.shanebrumback.com/tutorials/programming-keyboard-inputs-for-threejs-first-person-3d-games.html) |
+| 58 | [Rendering a 3D Cube with Three.js — Free Beginner Tutorial](https://www.shanebrumback.com/tutorials/rendering-a-3d-cube-with-threejs.html) |
+| 59 | [Make a Rigged 3D Capybara with Grok Bot and Three.js (No Code)](https://www.shanebrumback.com/tutorials/rigged-capybara-threejs.html) |
+| 60 | [Load & Control a Rigged 3D Character in Three.js (WASD) — Free GLB](https://www.shanebrumback.com/tutorials/rigged-super-soldier-threejs.html) |
+| 61 | [Selecting a 3D Cube with a Three.js Raycaster](https://www.shanebrumback.com/tutorials/selecting-3d-cube-with-threejs-raycasters.html) |
+| 62 | [How to Program a Simple Particle System — Free Three.js Tutorial](https://www.shanebrumback.com/tutorials/simple-particle-system.html) |
+| 63 | [Advantages of 3D Interactive Menus & Websites with Three.js](https://www.shanebrumback.com/tutorials/the-advantages-of-creating-3d-Interactive-menus-and-websites-using-threejs.html) |
+| 64 | [Build a Playable Three.js Game Character with Grok Bot](https://www.shanebrumback.com/tutorials/threejs-armored-soldier-grok-bot.html) |
+| 65 | [Build a Realistic Campfire with Grok Bot](https://www.shanebrumback.com/tutorials/threejs-campfire-grok-bot.html) |
+| 66 | [Blog Post - Three.js Examples - Exploring Interactive Visual Particle Systems](https://www.shanebrumback.com/tutorials/threejs-examples-exploring-interactive-visual-particle-systems.html) |
+| 67 | [Three.js Gerstner Waves and Buoyancy: Water Shader Tutorial](https://www.shanebrumback.com/tutorials/threejs-gerstner-waves-buoyancy.html) |
+| 68 | [Many Fires, Two Draw Calls — GPU Flames, Embers & Smoke in Three.js](https://www.shanebrumback.com/tutorials/threejs-gpu-fire-particles-two-draw-calls.html) |
+| 69 | [Endless Procedural Terrain in Three.js: Infinite Chunks + WASD](https://www.shanebrumback.com/tutorials/threejs-infinite-terrain-chunks-wasd-character.html) |
+| 70 | [Three.js Noise Terrain: fBm, Ridged Mountains + Domain Warping](https://www.shanebrumback.com/tutorials/threejs-noise-terrain-fbm-ridged-domain-warp.html) |
+| 71 | [3D Rockfire Explosion — Free Three.js Tutorial](https://www.shanebrumback.com/tutorials/threejs-rockfire-explosion.html) |
+| 72 | [Ground Mist and Smoke in One Draw Call with Three.js](https://www.shanebrumback.com/tutorials/threejs-smoke-ground-mist-super-soldier-battle.html) |
+| 73 | [Your First Three.js Scene: Spinning Cube — Beginner Tutorial](https://www.shanebrumback.com/tutorials/threejs-spinning-cube-starter.html) |
+| 74 | [Scatter Pickups on Three.js Terrain: Raycast Placement & Spacing](https://www.shanebrumback.com/tutorials/threejs-spread-pickups-terrain-raycast-spacing.html) |
+| 75 | [Three.js Terrain LOD: Skirts, Splat Shader and Worker Chunks](https://www.shanebrumback.com/tutorials/threejs-terrain-lod-splat-shader-grass.html) |
+| 76 | [Walls That Stop Bullets in Three.js — Box Colliders & BVH Raycasts](https://www.shanebrumback.com/tutorials/threejs-wall-colliders-bvh-bullet-blocking.html) |
+| 77 | [Threejs Examples - Tracking Animated 3D Objects With The Camera.](https://www.shanebrumback.com/tutorials/tracking-animated-3d-objects-with-the-camera.html) |
+| 78 | [Using Three.js Pointer Lock Controls for Online 3D Games](https://www.shanebrumback.com/tutorials/using-threejs-pointer-lock-controls-for-online-3d-games.html) |
+| 79 | [Three.js Water Shader Tutorial: Realistic Ocean (Live Demo + Code)](https://www.shanebrumback.com/tutorials/water-shader-effects.html) |
+| 80 | [Three.js FPS Controls: PointerLockControls, Pitch Clamp, Momentum](https://www.shanebrumback.com/tutorials/threejs-fps-controls-pointerlockcontrols-tutorial.html) |
+| 81 | [Three.js CAS Sharpen Pass: Contrast Adaptive Sharpening](https://www.shanebrumback.com/tutorials/threejs-cas-sharpen-pass-tutorial.html) |
+| 82 | [YouTube Video in Three.js: CSS3D Screen, VideoTexture and Glow VFX](https://www.shanebrumback.com/tutorials/threejs-youtube-video-texture.html) |
+| 83 | [Three.js Solar System for Beginners: Orbits and Hover-to-Learn](https://www.shanebrumback.com/tutorials/threejs-solar-system-beginner-tutorial.html) |
+| 84 | [Animating 3D GLTF Models in Three.js: AnimationMixer Tutorial](https://www.shanebrumback.com/tutorials/animating-3d-gltf-models.html) |
+| 85 | [Three.js Examples - Selecting 3D Minecraft Models Using Raycasters](https://www.shanebrumback.com/tutorials/selecting-3d-minecraft-models-using-raycasters.html) |
+| 86 | [Using Three.js to Develop Online 3D Browser Games](https://www.shanebrumback.com/tutorials/using-threejs-to-develop-online-3D=browser-games.html) |
 
 ## Articles
-Dev logs, game write-ups and Three.js/WebGL articles (69).
+Dev logs, game write-ups and Three.js/WebGL articles (71).
 
 | # | Title |
 |---|---|
-| 1 | [Pirate Ship Ocean: Remix a Three.js Sailing Galleon Template](https://www.shanebrumback.com/articles/pirate-ship-ocean-threejs-editor-template.html) |
-| 2 | [Three.js Projectile Trajectory: Why Game Shots Curve](https://www.shanebrumback.com/articles/threejs-projectile-trajectory-gravity-drag-wind.html) |
-| 3 | [Rail Grind Rush: Free Three.js 3D Rail Grinding Game](https://www.shanebrumback.com/articles/rail-grind-rush-threejs-rail-grinding-game.html) |
-| 4 | [Indie Forge Studio Live Code Editor: Mod, Tune & Publish 3D Games](https://www.shanebrumback.com/articles/indie-forge-studio-live-code-editor.html) |
-| 5 | [Three.js Car Physics: Why GTA-Style Driving Feels So Good](https://www.shanebrumback.com/articles/threejs-car-physics-gta-style-driving.html) |
-| 6 | [Lava Bridge Dash: Free Three.js 3D Lava Bridge Game](https://www.shanebrumback.com/articles/lava-bridge-dash-threejs-bridge-game.html) |
-| 7 | [Strike Flick: Free Three.js 3D Synthwave Bowling Game](https://www.shanebrumback.com/articles/strike-flick-threejs-bowling-game.html) |
-| 8 | [Three.js Multiplayer Game: Authoritative Server with WebSockets](https://www.shanebrumback.com/articles/threejs-multiplayer-game-authoritative-server-websockets.html) |
-| 9 | [Arena Blasters: Free 3D Arena Shooter in Your Browser](https://www.shanebrumback.com/articles/arena-blasters-free-3d-arena-shooter-browser-game.html) |
-| 10 | [Sky Strike Lanes: Free Three.js 3D Jet Lane Shooter Game](https://www.shanebrumback.com/articles/sky-strike-lanes-threejs-jet-lane-shooter-game.html) |
-| 11 | [Muscular System 3D Anatomy Quiz: Free Three.js Anatomy Game](https://www.shanebrumback.com/articles/muscular-system-3d-anatomy-quiz-threejs-game.html) |
-| 12 | [Joints & Ligaments 3D Anatomy Quiz: Free Three.js Anatomy Game](https://www.shanebrumback.com/articles/joints-ligaments-3d-anatomy-quiz-threejs-game.html) |
-| 13 | [Brain 3D Anatomy Quiz: Free Three.js Anatomy Game](https://www.shanebrumback.com/articles/brain-3d-anatomy-quiz-threejs-game.html) |
-| 14 | [Nervous System 3D Anatomy Quiz: Free Three.js Anatomy Game](https://www.shanebrumback.com/articles/nervous-system-3d-anatomy-quiz-threejs-game.html) |
-| 15 | [Digestive System 3D Anatomy Quiz: Free Three.js Anatomy Game](https://www.shanebrumback.com/articles/digestive-system-3d-anatomy-quiz-threejs-game.html) |
-| 16 | [Respiratory System 3D Anatomy Quiz: Free Three.js Anatomy Game](https://www.shanebrumback.com/articles/respiratory-system-3d-anatomy-quiz-threejs-game.html) |
-| 17 | [Cardiovascular System 3D Anatomy Quiz: Free Three.js Anatomy Game](https://www.shanebrumback.com/articles/cardiovascular-system-3d-anatomy-quiz-threejs-game.html) |
-| 18 | [Lymphatic System 3D Anatomy Quiz: Free Three.js Anatomy Game](https://www.shanebrumback.com/articles/lymphatic-system-3d-anatomy-quiz-threejs-game.html) |
-| 19 | [Skeletal System 3D Anatomy Quiz: Free Three.js Anatomy Game](https://www.shanebrumback.com/articles/skeletal-system-3d-anatomy-quiz-threejs-game.html) |
-| 20 | [Neon Turret Rush: Free Three.js 3D Turret Shooter Game](https://www.shanebrumback.com/articles/neon-turret-rush-threejs-turret-shooter-game.html) |
-| 21 | [Drift Dash: Free Three.js 3D Drift Racing Game](https://www.shanebrumback.com/articles/drift-dash-threejs-drift-racing-game.html) |
-| 22 | [Three.js Cloth Simulation: A Waving, Tearable Flag With Verlet Physics](https://www.shanebrumback.com/articles/threejs-cloth-simulation-verlet-flag.html) |
-| 23 | [Lane Gunner: Free Three.js 3D Neon Lane Shooter Game](https://www.shanebrumback.com/articles/lane-gunner-threejs-neon-lane-shooter-game.html) |
-| 24 | [Wall Flip: Free Three.js 3D Neon Wall Switch Game](https://www.shanebrumback.com/articles/wall-flip-threejs-neon-wall-switch-game.html) |
-| 25 | [Three.js Rapier Physics: Landing a 3D Rocket with Real Rigid Bodies](https://www.shanebrumback.com/articles/threejs-rapier-physics.html) |
-| 26 | [Rocket Lander: Free Three.js 3D Rocket Landing Game](https://www.shanebrumback.com/articles/rocket-lander-threejs-3d-rocket-landing-game.html) |
-| 27 | [Balloon Guard: Free Three.js 3D Shield Physics Game](https://www.shanebrumback.com/articles/balloon-guard-threejs-shield-physics-game.html) |
-| 28 | [Tap Jump Road: Free Three.js 3D Road Crossing Game](https://www.shanebrumback.com/articles/tap-jump-road-threejs-3d-road-crossing-game.html) |
-| 29 | [Three.js Character Controller: Why Feet Slide and How to Fix It](https://www.shanebrumback.com/articles/threejs-character-controller-foot-sliding.html) |
-| 30 | [Three.js Gamepad API: Xbox Controller Characters in the Browser](https://www.shanebrumback.com/articles/threejs-gamepad-api-xbox-controller.html) |
-| 31 | [Three.js Tutorials Membership: What Free and Premium Members Get in 2026](https://www.shanebrumback.com/articles/threejs-tutorials-membership-what-you-get.html) |
-| 32 | [AI](https://www.shanebrumback.com/articles/ais-impact-on-the-tech-industry.html) |
-| 33 | [AWS and GitHub Integration for Web Games: Deploy With Actions](https://www.shanebrumback.com/articles/aws-github-integration.html) |
-| 34 | [Three.js Cookbook by Jos Dirksen: Advanced Techniques Guide](https://www.shanebrumback.com/articles/book-threejs-cookbook-advanced-techniques.html) |
-| 35 | [Blender to Three.js Tutorial: Model, Export glTF and Load It in a Game](https://www.shanebrumback.com/articles/creating-3d-games-with-blender-and-threejs.html) |
-| 36 | [Creating 3D Virtual Educational Worlds with Three.js](https://www.shanebrumback.com/articles/creating-3d-virtual-educational-worlds.html) |
-| 37 | [Emberwood - Multiplayer Three.js 3D Open World Game](https://www.shanebrumback.com/articles/emberwood-multiplayer-3d-demo.html) |
-| 38 | [Three.js Floating Objects on Water: Making Super Soldier Battle's Ocean Come Alive](https://www.shanebrumback.com/articles/threejs-floating-objects-on-water.html) |
-| 39 | [Endless Procedural Terrain in Three.js, Part 1: Infinite Chunk Streaming](https://www.shanebrumback.com/articles/threejs-procedural-terrain.html) |
-| 40 | [Three.js Smoke Effect: Soft Smoke Plumes and Ground Mist That Don](https://www.shanebrumback.com/articles/threejs-smoke-effect.html) |
-| 41 | [Three.js Terrain Heightmap from Noise: Endless Procedural Terrain, Part 2](https://www.shanebrumback.com/articles/threejs-terrain-heightmap.html) |
-| 42 | [Three.js Terrain LOD and Terrain Shader: Endless Procedural Terrain, Part 3](https://www.shanebrumback.com/articles/threejs-terrain-lod.html) |
-| 43 | [Three.js with TypeScript - Build Interactive 3D Applications](https://www.shanebrumback.com/articles/threejs-typescript-interactive-3d-applications.html) |
-| 44 | [What is Three.js? — Powerful JavaScript 3D Library](https://www.shanebrumback.com/articles/threejs.html) |
-| 45 | [Why WebGL & Three.js Are the Future of Online Game Development](https://www.shanebrumback.com/articles/webgl-threejs-online-game-advantages.html) |
-| 46 | [How to Design 3D Games with Web Technology, Book 01 by Jordi Josa](https://www.shanebrumback.com/articles/book-how-to-design-3d-games-with-web-technology.html) |
-| 47 | [Three.js FPS Controls: The Four Fixes That Made Super Soldier Battle Feel Right](https://www.shanebrumback.com/articles/threejs-fps-controls.html) |
-| 48 | [Three.js Sharpen Filter: Adding CAS Sharpening to Super Soldier Battle](https://www.shanebrumback.com/articles/threejs-sharpen-filter-cas.html) |
-| 49 | [Zombie Attack: Free Three.js Voxel Zombie FPS Game](https://www.shanebrumback.com/articles/zombie-attack-voxel-fps-browser-game.html) |
-| 50 | [Metasports Basketball: Three.js 3D Metaverse Sports Game](https://www.shanebrumback.com/articles/metasports-basketball-3d-metaverse-demo.html) |
-| 51 | [Space Wow: Free Three.js 3D Dogecoin Space Shooter](https://www.shanebrumback.com/articles/space-wow-dogecoin-space-game.html) |
-| 52 | [SpaceX Falcon 9 Launch Complex: Free Three.js 3D World](https://www.shanebrumback.com/articles/spacex-falcon-9-launch-complex-3d-world.html) |
-| 53 | [AI Tic-Tac-Toe: Free Three.js Multiplayer Game Online](https://www.shanebrumback.com/articles/ai-tic-tac-toe-online-multiplayer.html) |
-| 54 | [FPS Game Starter: Play and Build a Three.js Shooter](https://www.shanebrumback.com/articles/fps-game-starter-threejs.html) |
-| 55 | [Super Soldier Battle: Free Three.js Team Shooter Game](https://www.shanebrumback.com/articles/super-soldier-battle-browser-fps.html) |
-| 56 | [Game Development with Three.js Book (Kindle): What You Will Learn](https://www.shanebrumback.com/articles/book-game-development-with-threejs.html) |
-| 57 | [Dev Log: Walk-In Bunkers and Beaches Land in Super Soldier Battle](https://www.shanebrumback.com/articles/dev-log-2026-10-21-bunkers-and-beaches.html) |
-| 58 | [Dev Log: Burning Ruins and Gunship Wrecks Light Up Super Soldier Battle](https://www.shanebrumback.com/articles/dev-log-2026-10-22-burning-ruins-and-wrecks.html) |
-| 59 | [Dev Log: Health, Ammo and Shield Pickups Now Spread Across the Island in Super Soldier Battle](https://www.shanebrumback.com/articles/dev-log-2026-10-23-health-ammo-shield-pickups.html) |
-| 60 | [Stack Tower 3D: Free Three.js Block Stacking Game](https://www.shanebrumback.com/articles/stack-tower-3d-threejs-block-stacking-game.html) |
-| 61 | [Orbit Dodge: Free Three.js 3D Space Arcade Game](https://www.shanebrumback.com/articles/orbit-dodge-threejs-space-arcade-game.html) |
-| 62 | [Color Gate Rush: Free Three.js Neon 3D Arcade Game](https://www.shanebrumback.com/articles/color-gate-rush-threejs-neon-arcade-game.html) |
-| 63 | [Lane Runner Drop: Free Three.js 3D Runner Game](https://www.shanebrumback.com/articles/lane-runner-drop-threejs-3d-runner-game.html) |
-| 64 | [Sky Hopper: Free Three.js 3D Bouncing Jump Game](https://www.shanebrumback.com/articles/sky-hopper-threejs-bouncing-jump-game.html) |
-| 65 | [Knife Spin: Free Three.js 3D Knife Throwing Game](https://www.shanebrumback.com/articles/knife-spin-threejs-knife-throwing-game.html) |
-| 66 | [Brick Blaster: Free Three.js Neon Breakout Game](https://www.shanebrumback.com/articles/brick-blaster-threejs-neon-breakout-game.html) |
-| 67 | [Helix Drop: Free Three.js 3D Helix Tower Ball Game](https://www.shanebrumback.com/articles/helix-drop-threejs-helix-tower-ball-game.html) |
-| 68 | [Snake Glide 3D: Free Three.js 3D Snake Game](https://www.shanebrumback.com/articles/snake-glide-3d-threejs-snake-game.html) |
-| 69 | [Fruit Slash: Free Three.js 3D Fruit Slicing Game](https://www.shanebrumback.com/articles/fruit-slash-threejs-fruit-slicing-game.html) |
+| 1 | [Snowball Sled Rush: Free Three.js 3D Christmas Sled Game](https://www.shanebrumback.com/articles/snowball-sled-rush-threejs-christmas-sled-game.html) |
+| 2 | [Ocean Voyage: Remix a Three.js Sailing Galleon Template](https://www.shanebrumback.com/articles/ocean-voyage-threejs-editor-template.html) |
+| 3 | [Pirate Ship Ocean: Remix a Three.js Sailing Galleon Template](https://www.shanebrumback.com/articles/pirate-ship-ocean-threejs-editor-template.html) |
+| 4 | [Three.js Projectile Trajectory: Why Game Shots Curve](https://www.shanebrumback.com/articles/threejs-projectile-trajectory-gravity-drag-wind.html) |
+| 5 | [Rail Grind Rush: Free Three.js 3D Rail Grinding Game](https://www.shanebrumback.com/articles/rail-grind-rush-threejs-rail-grinding-game.html) |
+| 6 | [Indie Forge Studio Live Code Editor: Mod, Tune & Publish 3D Games](https://www.shanebrumback.com/articles/indie-forge-studio-live-code-editor.html) |
+| 7 | [Three.js Car Physics: Why GTA-Style Driving Feels So Good](https://www.shanebrumback.com/articles/threejs-car-physics-gta-style-driving.html) |
+| 8 | [Lava Bridge Dash: Free Three.js 3D Lava Bridge Game](https://www.shanebrumback.com/articles/lava-bridge-dash-threejs-bridge-game.html) |
+| 9 | [Strike Flick: Free Three.js 3D Synthwave Bowling Game](https://www.shanebrumback.com/articles/strike-flick-threejs-bowling-game.html) |
+| 10 | [Three.js Multiplayer Game: Authoritative Server with WebSockets](https://www.shanebrumback.com/articles/threejs-multiplayer-game-authoritative-server-websockets.html) |
+| 11 | [Arena Blasters: Free 3D Arena Shooter in Your Browser](https://www.shanebrumback.com/articles/arena-blasters-free-3d-arena-shooter-browser-game.html) |
+| 12 | [Sky Strike Lanes: Free Three.js 3D Jet Lane Shooter Game](https://www.shanebrumback.com/articles/sky-strike-lanes-threejs-jet-lane-shooter-game.html) |
+| 13 | [Muscular System 3D Anatomy Quiz: Free Three.js Anatomy Game](https://www.shanebrumback.com/articles/muscular-system-3d-anatomy-quiz-threejs-game.html) |
+| 14 | [Joints & Ligaments 3D Anatomy Quiz: Free Three.js Anatomy Game](https://www.shanebrumback.com/articles/joints-ligaments-3d-anatomy-quiz-threejs-game.html) |
+| 15 | [Brain 3D Anatomy Quiz: Free Three.js Anatomy Game](https://www.shanebrumback.com/articles/brain-3d-anatomy-quiz-threejs-game.html) |
+| 16 | [Nervous System 3D Anatomy Quiz: Free Three.js Anatomy Game](https://www.shanebrumback.com/articles/nervous-system-3d-anatomy-quiz-threejs-game.html) |
+| 17 | [Digestive System 3D Anatomy Quiz: Free Three.js Anatomy Game](https://www.shanebrumback.com/articles/digestive-system-3d-anatomy-quiz-threejs-game.html) |
+| 18 | [Respiratory System 3D Anatomy Quiz: Free Three.js Anatomy Game](https://www.shanebrumback.com/articles/respiratory-system-3d-anatomy-quiz-threejs-game.html) |
+| 19 | [Cardiovascular System 3D Anatomy Quiz: Free Three.js Anatomy Game](https://www.shanebrumback.com/articles/cardiovascular-system-3d-anatomy-quiz-threejs-game.html) |
+| 20 | [Lymphatic System 3D Anatomy Quiz: Free Three.js Anatomy Game](https://www.shanebrumback.com/articles/lymphatic-system-3d-anatomy-quiz-threejs-game.html) |
+| 21 | [Skeletal System 3D Anatomy Quiz: Free Three.js Anatomy Game](https://www.shanebrumback.com/articles/skeletal-system-3d-anatomy-quiz-threejs-game.html) |
+| 22 | [Neon Turret Rush: Free Three.js 3D Turret Shooter Game](https://www.shanebrumback.com/articles/neon-turret-rush-threejs-turret-shooter-game.html) |
+| 23 | [Drift Dash: Free Three.js 3D Drift Racing Game](https://www.shanebrumback.com/articles/drift-dash-threejs-drift-racing-game.html) |
+| 24 | [Three.js Cloth Simulation: A Waving, Tearable Flag With Verlet Physics](https://www.shanebrumback.com/articles/threejs-cloth-simulation-verlet-flag.html) |
+| 25 | [Lane Gunner: Free Three.js 3D Neon Lane Shooter Game](https://www.shanebrumback.com/articles/lane-gunner-threejs-neon-lane-shooter-game.html) |
+| 26 | [Wall Flip: Free Three.js 3D Neon Wall Switch Game](https://www.shanebrumback.com/articles/wall-flip-threejs-neon-wall-switch-game.html) |
+| 27 | [Three.js Rapier Physics: Landing a 3D Rocket with Real Rigid Bodies](https://www.shanebrumback.com/articles/threejs-rapier-physics.html) |
+| 28 | [Rocket Lander: Free Three.js 3D Rocket Landing Game](https://www.shanebrumback.com/articles/rocket-lander-threejs-3d-rocket-landing-game.html) |
+| 29 | [Balloon Guard: Free Three.js 3D Shield Physics Game](https://www.shanebrumback.com/articles/balloon-guard-threejs-shield-physics-game.html) |
+| 30 | [Tap Jump Road: Free Three.js 3D Road Crossing Game](https://www.shanebrumback.com/articles/tap-jump-road-threejs-3d-road-crossing-game.html) |
+| 31 | [Three.js Character Controller: Why Feet Slide and How to Fix It](https://www.shanebrumback.com/articles/threejs-character-controller-foot-sliding.html) |
+| 32 | [Three.js Gamepad API: Xbox Controller Characters in the Browser](https://www.shanebrumback.com/articles/threejs-gamepad-api-xbox-controller.html) |
+| 33 | [Three.js Tutorials Membership: What Free and Premium Members Get in 2026](https://www.shanebrumback.com/articles/threejs-tutorials-membership-what-you-get.html) |
+| 34 | [AI](https://www.shanebrumback.com/articles/ais-impact-on-the-tech-industry.html) |
+| 35 | [AWS and GitHub Integration for Web Games: Deploy With Actions](https://www.shanebrumback.com/articles/aws-github-integration.html) |
+| 36 | [Three.js Cookbook by Jos Dirksen: Advanced Techniques Guide](https://www.shanebrumback.com/articles/book-threejs-cookbook-advanced-techniques.html) |
+| 37 | [Blender to Three.js Tutorial: Model, Export glTF and Load It in a Game](https://www.shanebrumback.com/articles/creating-3d-games-with-blender-and-threejs.html) |
+| 38 | [Creating 3D Virtual Educational Worlds with Three.js](https://www.shanebrumback.com/articles/creating-3d-virtual-educational-worlds.html) |
+| 39 | [Emberwood - Multiplayer Three.js 3D Open World Game](https://www.shanebrumback.com/articles/emberwood-multiplayer-3d-demo.html) |
+| 40 | [Three.js Floating Objects on Water: Making Super Soldier Battle's Ocean Come Alive](https://www.shanebrumback.com/articles/threejs-floating-objects-on-water.html) |
+| 41 | [Endless Procedural Terrain in Three.js, Part 1: Infinite Chunk Streaming](https://www.shanebrumback.com/articles/threejs-procedural-terrain.html) |
+| 42 | [Three.js Smoke Effect: Soft Smoke Plumes and Ground Mist That Don](https://www.shanebrumback.com/articles/threejs-smoke-effect.html) |
+| 43 | [Three.js Terrain Heightmap from Noise: Endless Procedural Terrain, Part 2](https://www.shanebrumback.com/articles/threejs-terrain-heightmap.html) |
+| 44 | [Three.js Terrain LOD and Terrain Shader: Endless Procedural Terrain, Part 3](https://www.shanebrumback.com/articles/threejs-terrain-lod.html) |
+| 45 | [Three.js with TypeScript - Build Interactive 3D Applications](https://www.shanebrumback.com/articles/threejs-typescript-interactive-3d-applications.html) |
+| 46 | [What is Three.js? — Powerful JavaScript 3D Library](https://www.shanebrumback.com/articles/threejs.html) |
+| 47 | [Why WebGL & Three.js Are the Future of Online Game Development](https://www.shanebrumback.com/articles/webgl-threejs-online-game-advantages.html) |
+| 48 | [How to Design 3D Games with Web Technology, Book 01 by Jordi Josa](https://www.shanebrumback.com/articles/book-how-to-design-3d-games-with-web-technology.html) |
+| 49 | [Three.js FPS Controls: The Four Fixes That Made Super Soldier Battle Feel Right](https://www.shanebrumback.com/articles/threejs-fps-controls.html) |
+| 50 | [Three.js Sharpen Filter: Adding CAS Sharpening to Super Soldier Battle](https://www.shanebrumback.com/articles/threejs-sharpen-filter-cas.html) |
+| 51 | [Zombie Attack: Free Three.js Voxel Zombie FPS Game](https://www.shanebrumback.com/articles/zombie-attack-voxel-fps-browser-game.html) |
+| 52 | [Metasports Basketball: Three.js 3D Metaverse Sports Game](https://www.shanebrumback.com/articles/metasports-basketball-3d-metaverse-demo.html) |
+| 53 | [Space Wow: Free Three.js 3D Dogecoin Space Shooter](https://www.shanebrumback.com/articles/space-wow-dogecoin-space-game.html) |
+| 54 | [SpaceX Falcon 9 Launch Complex: Free Three.js 3D World](https://www.shanebrumback.com/articles/spacex-falcon-9-launch-complex-3d-world.html) |
+| 55 | [AI Tic-Tac-Toe: Free Three.js Multiplayer Game Online](https://www.shanebrumback.com/articles/ai-tic-tac-toe-online-multiplayer.html) |
+| 56 | [FPS Game Starter: Play and Build a Three.js Shooter](https://www.shanebrumback.com/articles/fps-game-starter-threejs.html) |
+| 57 | [Super Soldier Battle: Free Three.js Team Shooter Game](https://www.shanebrumback.com/articles/super-soldier-battle-browser-fps.html) |
+| 58 | [Game Development with Three.js Book (Kindle): What You Will Learn](https://www.shanebrumback.com/articles/book-game-development-with-threejs.html) |
+| 59 | [Dev Log: Walk-In Bunkers and Beaches Land in Super Soldier Battle](https://www.shanebrumback.com/articles/dev-log-2026-10-21-bunkers-and-beaches.html) |
+| 60 | [Dev Log: Burning Ruins and Gunship Wrecks Light Up Super Soldier Battle](https://www.shanebrumback.com/articles/dev-log-2026-10-22-burning-ruins-and-wrecks.html) |
+| 61 | [Dev Log: Health, Ammo and Shield Pickups Now Spread Across the Island in Super Soldier Battle](https://www.shanebrumback.com/articles/dev-log-2026-10-23-health-ammo-shield-pickups.html) |
+| 62 | [Stack Tower 3D: Free Three.js Block Stacking Game](https://www.shanebrumback.com/articles/stack-tower-3d-threejs-block-stacking-game.html) |
+| 63 | [Orbit Dodge: Free Three.js 3D Space Arcade Game](https://www.shanebrumback.com/articles/orbit-dodge-threejs-space-arcade-game.html) |
+| 64 | [Color Gate Rush: Free Three.js Neon 3D Arcade Game](https://www.shanebrumback.com/articles/color-gate-rush-threejs-neon-arcade-game.html) |
+| 65 | [Lane Runner Drop: Free Three.js 3D Runner Game](https://www.shanebrumback.com/articles/lane-runner-drop-threejs-3d-runner-game.html) |
+| 66 | [Sky Hopper: Free Three.js 3D Bouncing Jump Game](https://www.shanebrumback.com/articles/sky-hopper-threejs-bouncing-jump-game.html) |
+| 67 | [Knife Spin: Free Three.js 3D Knife Throwing Game](https://www.shanebrumback.com/articles/knife-spin-threejs-knife-throwing-game.html) |
+| 68 | [Brick Blaster: Free Three.js Neon Breakout Game](https://www.shanebrumback.com/articles/brick-blaster-threejs-neon-breakout-game.html) |
+| 69 | [Helix Drop: Free Three.js 3D Helix Tower Ball Game](https://www.shanebrumback.com/articles/helix-drop-threejs-helix-tower-ball-game.html) |
+| 70 | [Snake Glide 3D: Free Three.js 3D Snake Game](https://www.shanebrumback.com/articles/snake-glide-3d-threejs-snake-game.html) |
+| 71 | [Fruit Slash: Free Three.js 3D Fruit Slicing Game](https://www.shanebrumback.com/articles/fruit-slash-threejs-fruit-slicing-game.html) |
 
 ## Links
 - Website: [www.shanebrumback.com](https://www.shanebrumback.com/)
